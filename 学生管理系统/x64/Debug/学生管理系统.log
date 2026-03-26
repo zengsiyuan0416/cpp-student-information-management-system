@@ -1,0 +1,19 @@
+﻿  stu.cpp
+F:\我的项目\学生管理系统\学生管理系统\stu.cpp(17,15): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+F:\我的项目\学生管理系统\学生管理系统\stu.cpp(25,9): warning C4996: 'fscanf': This function or variable may be unsafe. Consider using fscanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+F:\我的项目\学生管理系统\学生管理系统\stu.cpp(33,15): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+F:\我的项目\学生管理系统\学生管理系统\stu.cpp(76,29): warning C4267: “参数”: 从“size_t”转换到“int”，可能丢失数据
+F:\我的项目\学生管理系统\学生管理系统\stu.cpp(78,28): warning C4267: “参数”: 从“size_t”转换到“int”，可能丢失数据
+F:\我的项目\学生管理系统\学生管理系统\stu.cpp(229,29): warning C4267: “参数”: 从“size_t”转换到“int”，可能丢失数据
+F:\我的项目\学生管理系统\学生管理系统\stu.cpp(219,4): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+F:\我的项目\学生管理系统\学生管理系统\stu.cpp(230,4): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+F:\我的项目\学生管理系统\学生管理系统\stu.cpp(756,17): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+F:\我的项目\学生管理系统\学生管理系统\stu.cpp(779,16): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+F:\我的项目\学生管理系统\学生管理系统\stu.cpp(782,10): warning C4996: 'fscanf': This function or variable may be unsafe. Consider using fscanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+F:\我的项目\学生管理系统\学生管理系统\stu.cpp(833,15): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+F:\我的项目\学生管理系统\学生管理系统\stu.cpp(835,10): warning C4996: 'fscanf': This function or variable may be unsafe. Consider using fscanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  test.cpp
+  正在生成代码...
+F:\我的项目\学生管理系统\学生管理系统\stu.cpp(123,1): warning C4715: “isInStudent”: 不是所有的控件路径都返回值
+  LINK : 没有找到 F:\我的项目\学生管理系统\学生管理系统\x64\Debug\学生管理系统.exe 或上一个增量链接没有生成它；正在执行完全链接
+  学生管理系统.vcxproj -> F:\我的项目\学生管理系统\学生管理系统\x64\Debug\学生管理系统.exe
